@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "name": "Aaryan",
+      "phone": "9056122606",
+      "password": "Aaryan@123"
+    },
+    {
+      "name": "Aaryan",
+      "phone": "7508122606",
+      "password": "Aaryan@123"
+    }
+  ],
+  "bookings": [
+    {
+      "user_phone": "9056122606",
+      "arena_name": "Green Valley Cricket Ground",
+      "arena_emoji": "\ud83c\udfcf",
+      "slot": "6-7 AM",
+      "price": "\u20b9600/hr",
+      "booking_id": "AB6859"
+    },
+    {
+      "user_phone": "9056122606",
+      "arena_name": "Green Valley Cricket Ground",
+      "arena_emoji": "\ud83c\udfcf",
+      "slot": "7-8 AM",
+      "price": "\u20b9600/hr",
+      "booking_id": "AB2316"
+    },
+    {
+      "user_phone": "9056122606",
+      "arena_name": "Green Valley Cricket Ground",
+      "arena_emoji": "\ud83c\udfcf",
+      "slot": "9-10 AM",
+      "price": "\u20b9600/hr",
+      "booking_id": "AB8530"
+    }
+  ]
+}
